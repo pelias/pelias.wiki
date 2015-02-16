@@ -2,7 +2,7 @@
 
 Defining what are 'good' and 'bad' search results is very subjective; your opinion of what is 'relevant' may be very different from my own.
 
-To make matters even more confusing; results for users located abroad may be different from your own; data coverage in your locality may be unpredictable or just 'because geocoding' weird stuff happens..
+To make matters even more confusing; results for users located abroad may be different from your own; data coverage in your locality may be unpredictable; or just 'because geocoding' weird stuff happens..
 
 In order to define some objective truths of quality we will first have to make certain assumptions about **who are our users?** and the **products they will build with it**.
 
@@ -36,9 +36,9 @@ In effect this returns only the names of cities, towns and neighbourhoods.
 
 You can find this functionality all over the web, it powers the front page of all the top travel sites by providing an easy way for international organisations to quickly localise their **End Users**.
 
-- weather.com
-- hotels.com
+- airbnb.com
 - tinder.com
+- weather.com
 
 #### reverse
 
