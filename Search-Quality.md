@@ -76,23 +76,15 @@ Reverse address geocoding is not very common but you can see it most obviously i
 
 ## Quality Metrics
 
-Perceived quality can be divided up in to a few different areas, listed from most subjective -> most objective.
+Perceived quality can be divided up in to a few different areas, listed from most objective through to most subjective.
 
-### Intuition
+### Consistency
 
-How easy was it for an **End User** or an **API User** to find what they are looking for?
+How stable is this service, can I build on it now?
 
-- is the autocomplete confusing things more than helping?
-- do different queries seem to return results of varied quality?
-- does it fail to understand your language or cultural nuances?
-
-### Relevancy
-
-How relevant are the results for you & your neighbour?
-
-- are the results missing records you would expect to be there?
-- are you finding foreign places that seem irrelevant?
-- do you expect results to include foreign administrative areas?
+- is the system always available?
+- were you previously able to find something which is now gone?
+- is the overall quality improving or deteriorating?
 
 ### Coverage
 
@@ -102,13 +94,21 @@ How much of the world is covered and at what quality?
 - do you find the administrative hierarchy wrong/confusing?
 - is your street address missing from the results?
 
-### Consistency
+### Relevancy
 
-How stable is this service, can I build on it now?
+How relevant are the results for you & your neighbour?
 
-- is the system always available?
-- were you previously able to find something which is now gone?
-- is the overall quality improving or deteriorating?
+- are the results missing records you would expect to be there?
+- are you finding foreign places that seem irrelevant?
+- do you expect results to include foreign administrative areas?
+
+### Intuition
+
+How easy was it for an **End User** or an **API User** to find what they are looking for?
+
+- is the autocomplete confusing things more than helping?
+- do different queries seem to return results of varied quality?
+- does it fail to understand your language or cultural nuances?
 
 ## Automated Testing
 
