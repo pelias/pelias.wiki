@@ -1,5 +1,3 @@
-## Automated Testing
-
 In order to measure relative quality improvements we need to set up a way of running automated tests inside a continuous delivery pipeline.
 
 ### Grouping Tests
