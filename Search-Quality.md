@@ -30,6 +30,8 @@ As this is aimed at the **End User**, we must derive their intent almost exclusi
 - maps.google.com
 - here.com
 
+---
+
 ### Coarse Geocoding
 
 ![coarse](http://peter.johnson.s3.amazonaws.com/coarse.png)
@@ -52,6 +54,8 @@ An **API User** can quickly localise a list of users or place names in order to 
 
 Reverse coarse geocoding is more accurate than reverse place geocoding at the expense of being more costly to compute polygon intersections. In most cases (eg. where there is a high POI saturation) the admin data can be read from the nearest POI record.
 
+---
+
 ### Place Geocoding
 
 ![place](http://peter.johnson.s3.amazonaws.com/place.png)
@@ -70,6 +74,8 @@ Reverse place geocoding is not particularly useful unless those places are also 
 
 An **API User** or **End User** could very quickly find their 10 nearest cycle repair shops.
 
+---
+
 ### Address Geocoding
 
 ![address](http://peter.johnson.s3.amazonaws.com/address.png)
@@ -83,6 +89,8 @@ An essential part of routing software and postal addressing; both the **API User
 #### reverse
 
 Reverse address geocoding is not very common but you can see it most obviously in taxi apps where they need to determine your street location using only hardware sensors.
+
+---
 
 ## Quality Metrics
 
