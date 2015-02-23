@@ -18,6 +18,8 @@ In order to define some objective truths of quality we will first have to make c
 
 ### Global Gazetteer
 
+![gazeteer](http://peter.johnson.s3.amazonaws.com/gazeteer.png)
+
 Mapzen provides a consumer-oriented web application which allows an **End User** to query all available data.
 
 We aim to provide an intuitive **End User** experience comparable to what you would get using existing web-based geographic search tools. 
@@ -29,6 +31,8 @@ As this is aimed at the **End User**, we must derive their intent almost exclusi
 - here.com
 
 ### Coarse Geocoding
+
+![coarse](http://peter.johnson.s3.amazonaws.com/coarse.png)
 
 A common request from **API Users** is to only return results from certain administrative data layers.
 
@@ -50,6 +54,8 @@ Reverse coarse geocoding is more accurate than reverse place geocoding at the ex
 
 ### Place Geocoding
 
+![place](http://peter.johnson.s3.amazonaws.com/place.png)
+
 Some applications only require Points-of-Interest information, this is increasingly popular among mobile apps and social networks.
 
 An **End User** would expect to find a local eatery, train station or museum.
@@ -65,6 +71,8 @@ Reverse place geocoding is not particularly useful unless those places are also 
 An **API User** or **End User** could very quickly find their 10 nearest cycle repair shops.
 
 ### Address Geocoding
+
+![address](http://peter.johnson.s3.amazonaws.com/address.png)
 
 An essential part of routing software and postal addressing; both the **API User** and the **End User** expect to be able to find any street address they input.
 
