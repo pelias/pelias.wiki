@@ -46,6 +46,8 @@ Reverse coarse geocoding is extremely useful for Point-in-Polygon intersection.
 
 An **API User** can quickly localise a list of users or place names in order to improve their own data taxonomy.
 
+Reverse coarse geocoding is more accurate than reverse place geocoding at the expense of being more costly to compute polygon intersections. In most cases (eg. where there is a high POI saturation) the admin data can be read from the nearest POI record.
+
 ### Place Geocoding
 
 Some applications only require Points-of-Interest information, this is increasingly popular among mobile apps and social networks.
