@@ -127,7 +127,7 @@ The taxonomy should be considered a public API and so therefore deprecation shou
 ### Top Level
 
 - `accomodation` - hotels / other non-residential places to sleep
-- `adult` - not appropriate for young people, places focussed primarily on sex, erotica, nudity, gambling or illicit drugs
+- `adult` - not appropriate for young people, places focussed primarily on sex, erotica, nudity, gambling or illicit drugs (used as a negative filter)
 - `entertainment` - personal enjoyment, fun, all ages
 - `education` - primary focus is education/training/study
 - `finance` - primary focus is money/currency/investment
