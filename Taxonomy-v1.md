@@ -2,7 +2,7 @@
 
 This proposal is an attempt at categorizing and classifying places-of-interest in order to facilitate the building of industry and interest specific geocoders.
 
-The aim is to be able to provide geocoders which focus on eating/drinking or public transport, at the time of writing this is not currently possible as the only methods of filtering data are by dataset and geography.
+The aim is to be able to provide geocoders which focus on eating/drinking or public transport, at the time of writing this is not currently possible as the only methods of filtering data are by fulltext matching, origin dataset and geography.
 
 Introducing a taxonomy will give end users much more powerful filtering operations to achieve results for queries like '10 nearest bars' and the airport geocoder you see on popular travel sites such as skyscanner and kayak.
 
