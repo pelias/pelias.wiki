@@ -6,7 +6,9 @@ The aim is to be able to provide geocoders which focus on eating/drinking or pub
 
 Introducing a taxonomy will give end users much more powerful filtering operations to achieve results for queries like '10 nearest bars' and the airport geocoder you see on popular travel sites such as skyscanner and kayak.
 
-## Sorting
+## Motivation
+
+### Sorting
 
 In order to weight 'important' places higher than 'less important' places we need to establish which entries are more 'valuable' to the end user and show them higher up in the results list.
 
@@ -18,7 +20,7 @@ Currently we can only weight records and sort results according to the dataset f
 
 We need a way of tagging individual entries within each dataset against a common taxonomy in order to adjust the sorting of results at query time.
 
-## Filtering
+### Filtering
 
 In order to filter results based on their classification we need to first establish what is a 'transport' place, what is a 'food' place etc. so that we can request those places to be included/excluded from the search results.
 
