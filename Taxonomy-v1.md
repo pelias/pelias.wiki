@@ -95,7 +95,7 @@ The top level of their data taxonomy describes the type of data:
 
 ```
 'Address',
-'Postal'',
+'Postal',
 'Coordinate System',
 'Populated Place',
 'POI'
@@ -141,7 +141,7 @@ https://github.com/mapzen/poipond/blob/c3eb284ca18efbcbd5917b718e3114209c2e31d9/
 
 Mapzen has an existing POI classification project which contains a mapping between OSM tags and a simplified taxonomy.
 
-The top-level categories are 7 top level categories including 'Other', the most details categories are 'Restaurants' and 'Shopping':
+The top-level categories are 7 top level categories including 'Other', the most detailed categories are 'Restaurants' and 'Shopping':
 
 ```
 'Restaurants',
