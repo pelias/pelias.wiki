@@ -32,10 +32,11 @@ Filtering is also particularly useful for reverse place geocoding where a user c
 
 ## Existing place taxonomies
 
-This proposal is based off 4 established place classification taxonomies, each with a different focus.
+This proposal is based off 5 established place classification taxonomies, each with a different focus.
 
 - foursquare venue API
 - google places API v3
+- ESRI geocoder
 - openstreetmap features
 - mapzen poipond
 
@@ -83,6 +84,42 @@ They seem to have made an attempt to drill-down further in some areas than other
 In 'table2' they have what appears to be internal tags, which they say you cannot explicitely target using the 'types' filter.
 
 This may be telling of how they categorize their data internally, it might be a good idea for us to explore this option too; rather than the existing 'layer==dataset' approach we have for admin areas.
+
+### ESRI geocoder
+
+https://developers.arcgis.com/rest/geocode/api-reference/geocoding-category-filtering.htm#ESRI_SECTION1_502B3FE2028145D7B189C25B1A00E17B
+
+The ESRI taxonomy is simple and yet drills down within categories like 'Food' sufficiently enough to provide domain specific geocoding possible.
+
+The top level of their data taxonomy describes the type of data:
+
+```
+'Address',
+'Postal'',
+'Coordinate System',
+'Populated Place',
+'POI'
+```
+
+The second-level taxonomy for the 'POI' category is:
+
+```
+'Arts and Entertainment',
+'Education',
+'Food',
+'Land Features',
+'Nightlife Spot',
+'Parks and Outdoors',
+'Professional and Other Places',
+'Residence',
+'Shops and Service',
+'Travel and Transport',
+'Water Features',
+```
+
+Interestingly, they provide categories for geological features in the 'Land Features' and 'Water Features' categories.
+
+The 'Food' category has a nice coverage of most common eating venues.
 
 ### Openstreetmap
 
