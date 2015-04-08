@@ -26,8 +26,6 @@ In order to filter results based on their classification we need to first establ
 
 For example, if a user simply requires an autocomplete for the airports in the world they could elect to include only 'airport' places.
 
-Another example is parental filtering, what if we could remove places not appropriate for children, would this encourage wider adoptance of the product?
-
 Filtering is also particularly useful for reverse place geocoding where a user could request '10 nearest eateries' or 'the nearest police station'
 
 ## Existing place taxonomies
@@ -170,7 +168,6 @@ The taxonomy should be considered a public API and so therefore deprecation shou
 ### Top Level
 
 - `accomodation` - hotels / other non-residential places to sleep
-- `adult` - not appropriate for young people, places focussed primarily on sex, erotica, nudity, gambling or illicit drugs (used as a negative filter)
 - `entertainment` - personal enjoyment, fun, all ages
 - `education` - primary focus is education/training/study
 - `finance` - primary focus is money/currency/investment
