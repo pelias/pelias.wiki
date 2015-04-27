@@ -1,3 +1,5 @@
+**note**: this feature has been integrated and the most up-to-date list of the current taxonomy can be found in the mapping files: https://github.com/pelias/openstreetmap/blob/master/config/category_map.js
+
 # Taxonomy
 
 This proposal is an attempt at categorizing and classifying places-of-interest in order to facilitate the building of industry and interest specific geocoders.
