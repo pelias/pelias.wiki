@@ -1,4 +1,4 @@
-**note**: this feature has been integrated and the most up-to-date list of the current taxonomy can be found in the mapping files: https://github.com/pelias/openstreetmap/blob/master/config/category_map.js
+**note**: this feature has been integrated and the most up-to-date list of the current taxonomy can be found in the [mapping files](https://github.com/pelias/openstreetmap/blob/master/config/category_map.js)
 
 # Taxonomy
 
