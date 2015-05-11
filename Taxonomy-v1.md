@@ -178,6 +178,8 @@ The taxonomy should be considered a public API and so therefore deprecation shou
 - `food` - eating & drinking, from fine-dining to food trucks & supermarkets
 - `government` - govt buildings including all branches of national and foreign govts. includes fire/police/embassy/courthouse buildings & military installations
 - `health` - physical/mental health & pharmaseutical professionals including both retail and services. does not include general wellbeing or spirituality. does not include animals
+- `industry` - primary focus is processing of raw materials, manufacture of goods in factories.
+- `natural` - geological features such as rivers, lakes, mountains etc.
 - `nightlife` - places where adults go to socialize and relax in the evening. do not use for places which primarily cater to young people
 - `recreation` - sports, gyms, parks and the outdoors, wellbeing
 - `religion` - places of worship (all forms), ceremonial sites, spirituality
