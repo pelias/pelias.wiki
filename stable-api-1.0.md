@@ -93,3 +93,4 @@ At present there is no way to identify or contact external developers using the 
 
 
 # General Notes
+We have a standard way of accepting lat, lons. They behave one way. We have a single expected way bounding boxes behave. We also offer a specific bounding box syntax for declaration of components.
