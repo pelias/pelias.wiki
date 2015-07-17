@@ -88,7 +88,7 @@ An essential part of routing software and postal addressing; both the **API User
 
 #### reverse
 
-Reverse address geocoding is not very common but you can see it most obviously in taxi apps where they need to determine your street location using only hardware sensors.
+Reverse address geocoding is not very common but you can see it most obviously in taxi apps where they need to determine your street location using only hardware sensors. It is also prevalent in city-level applications where a sensor (e.g. a police car is logging an incident). This use case also serves as a proxy if a client (or geocoder) does not support [block-face geocoding](http://www12.statcan.gc.ca/census-recensement/2011/ref/dict/geo003-eng.cfm).
 
 ---
 
@@ -103,6 +103,9 @@ How stable is this service, can I build on it now?
 - is the system always available?
 - were you previously able to find something which is now gone?
 - is the overall quality improving or deteriorating?
+- is the API changing?
+ - are the structure for calls changing?
+ - is the data structure or content of the response changing?
 
 ### Coverage
 
