@@ -28,12 +28,13 @@ For a discussion of different kinds of geocoding, please see the excellent [Geoc
 _search_ has a lot of connotations. [harish's `search` vs `find` endpoints - one for geocoding, one for asking questions a la global gazetteer].
 
 ### The Successor to `/search`
-Same functionality. Shiny new name.
+Same functionality. Shiny new name. Maybe.
 
 #### Rename `?input=` to something more specific
 `?q=` tends to be the most common syntax. Common to Lucene & other geocoders.
 
 #### Geobias
+Reintroduce the capacity for geobias (via lat/lon or "zoom") to use query mixing and intelligently .
 
 ### `/doc` endpoint (DISCUSSION)
 The `/doc` endpoint enables a user to request the underlying document for a given place from Elasticsearch. Calls to `/doc` are inherently ephemeral as a rebuild of the index _may_ lead to a different ID for the same document (IDs are unstable).
@@ -103,7 +104,13 @@ We have a standard way of accepting lat, lons. They behave one way. We have a si
 
 - Return result quality
 
-- Context block vs query block
- - Score impacts query, context impacts scope of search
+- JSON in the query to specify things like bbox, latlon (where things can be intuited)
+<code>
+latlon=23,42
 
-Score impacts sort
+vs
+
+latlon = {
+"lat" : 23,
+"lon" : 42
+}
