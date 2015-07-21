@@ -102,3 +102,8 @@ We have a standard way of accepting lat, lons. They behave one way. We have a si
 - Return street intersection
 
 - Return result quality
+
+- Context block vs query block
+ - Score impacts query, context impacts scope of search
+
+Score impacts sort
