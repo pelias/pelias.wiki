@@ -25,7 +25,7 @@ For a discussion of different kinds of geocoding, please see the excellent [Geoc
 ## Your Useful Tools for Navigating This Document
 There are a few adjacent documents that lay out these proposals in different ways:
 
-- [API Design Spreadsheet](https://docs.google.com/a/mapzen.com/spreadsheets/d/1lwtHT0-l-0gzYKdTKx8cZysnEMZKq2vASf0buyieSaI/edit?usp=sharing) is a design document laying out the changes we're looking to make to endpoints & paramaters. This is the cleanest way of seeing the proposed changes.
+- [API Design Spreadsheet](https://docs.google.com/a/mapzen.com/spreadsheets/d/1lwtHT0-l-0gzYKdTKx8cZysnEMZKq2vASf0buyieSaI/edit?usp=sharing) is a design document laying out the changes we're looking to make to endpoints & parameters. This is the cleanest way of seeing the proposed changes.
 - [GeocodeJSON-spec repository](https://github.com/geocoders/geocodejson-spec) is an effort to create a standard geocoder response format started by [Yohan Boniface](https://github.com/yohanboniface) of the [Addok](https://github.com/etalab/addok) address geocoder & formerly of the [Photon](https://github.com/komoot/photon) Elasticsearch geocoder. As this is a new standard, we're likely to finalize before they do, so we'll have to do our best keep our output aligned to both the standard, but also to our emerging Mapzen taxonomy being designed for the [Who's on First Gazetteer](https://github.com/mapzen/theory-whosonfirst/blob/master/PLACETYPES.md) for interoperability within Mapzen's products.
 - [Who's on First Gazetteer](https://github.com/mapzen/theory-whosonfirst) Read through the theory document. It's a preview of the future.
 
@@ -44,7 +44,7 @@ The *context* limits the scope of the query. For `/search` and `/reverse` these 
 
 The *format* controls how it is displayed, not (necessarially) affecting the content itself of the search.
 
-There will of course be some epestemological inconsistencies. Such is life. We will debate them and surface them.
+There will of course be some epistemological inconsistencies. Such is life. We will debate them and surface them.
 
 #### ENDPOINT: `/search`
 
