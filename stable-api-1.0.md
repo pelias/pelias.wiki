@@ -46,15 +46,39 @@ The *format* controls how it is displayed, not (necessarially) affecting the con
 
 There will of course be some epistemological inconsistencies. Such is life. We will debate them and surface them.
 
-#### ENDPOINT: `/search`
+#### Enpoints
 
-##### Rename `?input=` to something more specific
-`?q=` tends to be the most common syntax. Common to Lucene & other geocoders.
+| __GET__ | __`/search`__ |
+| --- | --- |
 
-#### Geobias
-Reintroduce the capacity for geobias (via lat/lon or bbox) to use query mixing and intelligently enable/disable it via the `strict` boolean.
+##### Parameters
 
-//TODO ESPLAIN THIS BETTER
+| __name__ | __other names__ | __type__ | __impacts__ | __description__ |
+| --- | --- | --- | --- | --- |
+| `text` | `q`, `query` | `string` |  _score_ | linguistic search query |
+| `extent` | `geobias`, `area` | `object` | _scope_ | object indicating the geographic scope |
+| `extent.lat` | `y` | `number` | _scope_ | latitude of the center point |
+| `extent.lon` | `x` | `number` | _scope_ | longitude of the center point |
+| `extent.radius` | `distance` | `number` | _scope_ | search radius from center point. __ONLY__ w/ center point |
+| `extent.min_lat` | `bottom` | `number` | _scope_ | bbox component |
+| `extent.max_lat` | `top` | `number` | _scope_ | bbox component |
+| `extent.min_lon` | `left` | `number` | _scope_ | bbox component |
+| `extent.max_lon` | `right` | `number` | _scope_ | bbox component |
+| `extent.strict` | | `boolean` | _scope_ | indicates whether the results should be strictly limited to the extent, or if the extent should be used to surface results closer to it, but not limit to the area |
+
+##### NOTES
+__Input__
+> Rename `?input=` to something more specific
+> `?q=` tends to be the most common syntax. Common to Lucene & other geocoders.
+
+__Geobias__
+> Reintroduce the capacity for geobias (via lat/lon or bbox) to use query mixing and intelligently enable/disable it via the `strict` boolean.
+>
+> //TODO ESPLAIN THIS BETTER
+
+#### ENDPOINT: `/reverse`
+
+> missing
 
 #### ENDPOINT: `/suggest`
 We're bringing it back!
