@@ -94,6 +94,11 @@ The `/doc` endpoint enables a user to request the underlying document for a give
 - `/location`
 - `/venue`
 
+#### ENDPOINT: `/feedback`
+POST or PUT your way to a JSON blob of unhappy results.
+
+*QUESTION:* What is the minimum viable metadata schema we should collect? How do we tie it to results?
+
 
 ### Response Document
 
