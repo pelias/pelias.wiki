@@ -121,6 +121,7 @@ Necessary Precursor to batch geocoding
 * [HTTP Response codes](http://httpstatusrappers.com/index.html)
 * Specifics of content
 * how to version the API
+* Implementation of [DO NOT TRACK](http://donottrack.us/) (via header & query parameter)
 
 
 # Current Use Patterns
