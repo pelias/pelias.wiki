@@ -12,3 +12,5 @@
 [openaddresses] https://github.com/pelias/openaddresses/compare/production...master
 
 [acceptance-tests] https://github.com/pelias/acceptance-tests/compare/production...master
+
+[scripts] https://github.com/pelias/scripts/compare/production...master
