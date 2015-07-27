@@ -137,7 +137,7 @@ Lots of this introduces complex query syntax. How best to enable this? Should re
 
 ## Geometry in the documents (and reverse geocode search)
 
-## HERESEY! GeoJSON sucks. How do we make links and link-rels a part of how this plays nice?
+## HERESEY! GeoJSON has no links and makes hypermedia APIs hard. How do we make links and link-rels a part of how this plays nice?
 
 
 # General Notes
