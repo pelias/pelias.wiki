@@ -33,14 +33,14 @@ There are a few adjacent documents that lay out these proposals in different way
 
 ### API Calls
 #### Notes about the format
-API calls have been broken up into 3 different categories across all endpoints:
-- Query
-- Context / Scope (still debating terminology)
+API calls have been broken up into 4 different categories across all endpoints:
+- Search
+- Scope
 - Format
 
-The *query* is the core context being searched for. In `/search` that's the `input` text or `category`, while in `/reverse`, it is the `lat/lon`. This is the required input that drives the search.
+The *search* is the core context being searched for. In `/search` that's the `input` text or `category`, while in `/reverse`, it is the `lat/lon`. This is the required input that drives the search.
 
-The *context* limits the scope of the query. For `/search` and `/reverse` these are the additional elements that control how we consider results. e.x. `category` and `lat/lon` are the *context* for `/search`.
+The *scope* limits the scope of the query. For `/search` and `/reverse` these are the additional elements that control how we consider results. e.x. `category` and `lat/lon` are the *context* for `/search`.
 
 The *format* controls how it is displayed, not (necessarially) affecting the content itself of the search.
 
