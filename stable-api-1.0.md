@@ -12,7 +12,7 @@ Doing this right will take some time and consideration, thinking through the sys
 # The Work So Far
 Already Pelias is one seen as one of the leading emerging candidates for OSM geocoding. Which means we've got to exceed the hype.
 
-For a discussion of different kinds of geocoding, please see the excellent [Geocoding Use Cases](Search-Quality#use-cases) started by [Peter](https://github.com/insertcoffee).
+For a discussion of different kinds of geocoding, please see the excellent [Geocoding Use Cases](Search-Quality#use-cases) started by [Peter](https://github.com/missinglink).
 
 # Requirements for V1
 
