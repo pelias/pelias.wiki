@@ -16,6 +16,9 @@ Focus in all of these should be a focus on **quality** over quantity. We should 
 ### Acceptance Tests:
 "_Popular_" places worldwide will be developed from the most trafficked pages on Wikipedia that have geotags. We'll find the top few thousand and cull the list from these. These will then be categorized into key kinds of searches (i.e. must this be the top result in search/autocomplete or merely in the top 5 result sets for a given query, should certain tests be used when looking at certain critical localities) and creating actual test queries covering all core areas of functionality. Emphasis here will be on creating a core set of "DNFU" queries that let us know if we have objectively "broken" something.
 
+We need to have a collection of addresses that we should be able to reliably find, such as Mapzen office locations, for example. These can be built by hand or extracted from OSM and OpenAddresses in some automated fashion.
+
+Tests that cover features such as layers and sources filters, as well as focus parameters should be created/updated.
 
 ### "Fuzzy" Tests
 Fuzzy tests will also get their start from this set of Wikipedia drawn data.
