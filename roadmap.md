@@ -42,7 +42,7 @@ And we can't treat this like it's "just a search engine". It's more. There's a l
 ## Known Deficiencies
 * Abbreviations - only work at country level, not yet live for states and cities [Who's on First is a building block to fixing this]
 * Postal Codes - Really hard, deeply inconsistent. Can make some progress from POImatching on addresses out of OSM + OpenAddresses, but doesn't let us really offer postal code search with any comprehensiveness
-* Query Consistency -
+* Query Consistency - When we determine a query is (definitively) an address, we should only be happy if we treat it as an address. The same is true of localities (a bit harder).
 * Internationalization and Localization
  * We only import the "Primary name" for a place, so no "Eiffel Tower", only "Le Tour Eiffel"
  * Address parsing is a setback to the system; needs structure for addresses outside of US + Australia (see [OpenCage Addresses](https://github.com/OpenCageData/address-formatting) + [LibPostal](https://github.com/openvenues/libpostal))
@@ -51,10 +51,6 @@ And we can't treat this like it's "just a search engine". It's more. There's a l
  * Illustrating data gaps
  * Illustrating interpretation gaps
  * We absolutely need to find a way to elevate to our potential users + the open data participants where there are gaps in data as well as gaps in interpretation of that data (e.g. address formatting, localization, translation)
-* Illustrating interpretation gaps
-
-
-
 
 ## Who Comes Next
 * Autocomplete
@@ -70,7 +66,10 @@ And we can't treat this like it's "just a search engine". It's more. There's a l
  * Batch Users
   * Faraday
   * Ontodia
-  *
+* Reverse
+ * End Users
+  * [TK TK]
+ * Business Users
 
 
 # Short-Term Nitty-Gritty
@@ -79,8 +78,8 @@ _Who's on First_ is a remarkably comprehensive global gazetteer. Where it is rig
 
 It provides a lot of the data we're going to need to make smart judgements about weighting global results for "areas".
 
-### Reverse Geocoding
-
+### Reverse Coarse Geocoding
+Reverse Coarse Geocoding should be offered as a standalone component to the Pelias suite that enables point-in-polygon geocoding for Mapzen Search, a serious deficiency of the current offering. Peter + Diana are working on
 
 ##
 
@@ -90,9 +89,11 @@ It provides a lot of the data we're going to need to make smart judgements about
 ## Analysis Engine
 
 ## "Searching" for POI's vs "Geocoding" for addresses
+"Searching" for a place by name is structurally different from looking for an address. For one thing, the domains in which 
 
 ## "Query Consistency" (or: What to do about getting results "Right")
-
+note: hetereogeneus and unambiguous
+* If the city + the county are the same, all someone gives a crap about is the city and the county (e.g. fairfield, ct, Fairfield County, cT  )
 
 
 # Definitions
