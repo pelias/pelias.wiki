@@ -3,7 +3,7 @@
 #### step 1
 Make yourself a github token, like so
 
-![insert image here]()
+![screenshot](images/github_api_access_token.png)
 
 #### step 2
 Clone and install [repo-crawler](https://github.com/dianashk/repo-crawler)
