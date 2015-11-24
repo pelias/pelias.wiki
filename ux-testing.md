@@ -28,5 +28,5 @@ This is a first stab at possible user groups. If this sounds like crazytalk, edi
 
 * Commodity Batch Geocoding
 * Didn't Know They Wanted a Geocoder, But it Sounds Like What They Need Now That They Know About It
-* App Developer Looking For Place Autocomplete
+* App Developer Looking For The Easiest Possible Way To Confirm Places
 * 
