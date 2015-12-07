@@ -14,3 +14,5 @@
 ## Admin Areas
  - exact matches dominate more popular places
    - example: london, uk. matches Lo Lillo, Lons, Lond, Londo, and then finally London
+ - lack of state abbreviations means we often find cities without the state, but not with
+   - example: [Portland](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=portland) vs [Portland, OR](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=portland,%20OR)
