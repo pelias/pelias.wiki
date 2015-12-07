@@ -17,3 +17,6 @@
  - lack of state abbreviations means we often find cities without the state, but not with
    - example: [Portland](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=portland) vs [Portland, OR](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=portland,%20OR)
    - this also affects address search
+ - admin areas matching street text
+   - this is because we don't do any address parsing to match parts of the input text
+   -ex [2001 East Willard Street, Philadelphia, PA, 19134](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=2001%20East%20Willard%20Street,%20Philadelphia,%20PA,%2019134) fails where [2001 East Willard Street](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=2001%20East%20Willard%20Street,%20Philadelphia,%20PA,%2019134) works. hitting the [search endpoint with the full address](http://pelias.github.io/compare/#/v1/search%3Ftext=2001%20East%20Willard%20Street,%20Philadelphia,%20PA,%2019134) also works, demonstrating that lack of address parsing is the culprit
