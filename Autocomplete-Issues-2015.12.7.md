@@ -12,3 +12,5 @@
 [3577 Jackson St San Francisco 94118](http://pelias.github.io/compare/#/v1/autocomplete%3Ftext=3577%20Jackson%20St%20San%20Francisco,%20CA%2094118) does not
 
 ## Admin Areas
+ - exact matches dominate more popular places
+   - example: london, uk. matches Lo Lillo, Lons, Lond, Londo, and then finally London
