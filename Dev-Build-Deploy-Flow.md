@@ -7,7 +7,7 @@
 :two: Submit PR (to `api`, `openstreetmap`, etc) and do the following:
  > Acceptance Tests: `env=DEV` `branch=feature_branch`
 
-:three: Get team buy-in `(+2)` || `(+1) + (+1)` || :ship: || :shipit: || `LGTM` || `GTG`
+:three: Get team buy-in `+2` || :+1: :+1: || :ship: || :shipit: || `LGTM` || `GTG`
 
 :four: Merge code and tests to `master` and deploy to __`DEV`__ environment.
  > Acceptance Tests: `env=DEV` `branch=master`
