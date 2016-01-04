@@ -107,3 +107,8 @@ Used for folks who bulk sanitize addresses through the library / geocoder
 
 # Previous Issues
 Please move all resolved issues with a date and a link to github commit from which issue is resolved
+
+
+# Open Questions
+## Model Consistency
+How to ensure that a model is going to be the same across all builds for a release (e.g. an extra API machine gets added, what model does it get?)
