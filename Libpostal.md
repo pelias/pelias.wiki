@@ -112,3 +112,5 @@ Please move all resolved issues with a date and a link to github commit from whi
 # Open Questions
 ## Model Consistency
 How to ensure that a model is going to be the same across all builds for a release (e.g. an extra API machine gets added, what model does it get?)
+
+Right now Al controls the model. How can we ensure this is versioned?
