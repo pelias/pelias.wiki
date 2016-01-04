@@ -29,4 +29,15 @@ This is a first stab at possible user groups. If this sounds like crazytalk, edi
 * Commodity Batch Geocoding
 * Didn't Know They Wanted a Geocoder, But it Sounds Like What They Need Now That They Know About It
 * App Developer Looking For The Easiest Possible Way To Confirm Places
-* 
+* App Reverser
+* AdTech Reverser
+
+
+## Commodity Batch Geocoder
+
+
+## App Reverser
+Best personified by our Accelerator neighbors, Scarlet, these folks have lots of users and want to provide the weather to them when their users wake up every morning. 
+
+## AdTech Reverser
+Nobody ever has just one question for a reverse geocoder. These folks have datsets, full of lots of datapoints, and they want to know what it, or where it is. 
