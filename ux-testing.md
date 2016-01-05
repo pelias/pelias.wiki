@@ -27,6 +27,15 @@ Here we'll outline the general approach we hope to take, our core market segment
 This is a first stab at possible user groups. If this sounds like crazytalk, edit it and [email me](mailto:dr@mapzen.com).
 
 * Commodity Batch Geocoding
-* Didn't Know They Wanted a Geocoder, But it Sounds Like What They Need Now That They Know About It
-* App Developer Looking For The Easiest Possible Way To Confirm Places
-* 
+* App Developer Looking For The Easiest Possible Way To Confirm Places / Autocomplete
+* Market Research Company Looking to Join Datapoints together Based on Addresses
+* Batch Geocoding, But Want to Run In Their Own Operation
+* Custom Data / Proprietary data
+
+
+# Next Steps
+
+## User Interviews
+We'll set up interviews with several folks across these areas. 
+
+##
