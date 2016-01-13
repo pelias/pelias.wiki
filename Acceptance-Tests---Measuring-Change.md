@@ -40,3 +40,22 @@ _A note on timing: if it's taking a while to get a PR tested, flag it to the tea
 If you're an open source contributor looking to contribute code, reach out to a member of the team (either via our [Gitter Chat](https://gitter.im/pelias) or via [email](mailto:search@mapzen.com)) and we'll help you get set up. If this clause is still here, there's a good chance we haven't created a separate helpfile for "Getting Started with Testing" because we're just getting this process off the ground. Please reach out, and it'll likely help us even more folks out.
 
 To answer the question posed by this section header: all of us.
+
+
+# Updating Tests After a Build Fails
+Normal build (kicks off weekly + manually):
+1. prodbuild creates a schema from staging branch, run all importers from staging branch, and when all the importers are done
+2. Prodbuild runs acceptance test from staging branch
+3. IF succeeds: cRreates a snapshot on S3 of all of Prodbuild's Elasticsearch index
+4. Manual merge of all staging branches to production
+5. Human runs Script to roll everything over, then the script finishes by deploying API
+
+If a test fails (because of a bad test) during a weekly build:
+1. prodbuild creates a schema from staging branch, run all importers from staging branch, and when all the importers are done
+2. Prodbuild runs acceptance test from staging branch
+3. TEST FAILS - email goes out
+4. Human investigates, updates tests (PR)
+5. Test should be labeled - `buildfix`
+6. Test gets merged to branch `master`, then to branch `staging`
+7. From branch `staging`, rerun prodbuild, while disabling importing (there's a big config file that lets you do that)
+8. Returns Step 3 (above - s3 snapshot)
