@@ -35,16 +35,67 @@ This is a first stab at possible user groups. If this sounds like crazytalk, edi
 * App Developer Looking For The Easiest Possible Way To Confirm Places
 * App Reverser
 * AdTech Reverser
+* Political Data users
+* Governments + Municipalities
+* Delivery / Home Service Firms
+
+
+## Autocomplete users
 
 
 ## Commodity Batch Geocoder
+### Political Data Analysts
+* ex
+ * TurboVote
+ * Political Campaigns
+ * Advocacy groups
+* Subsets
+* Must Haves
+ * Matching valid addresses; if its a
+* Nice to Have
+ * Address normalization; folks often use address normalization in the geocoder as their address normalization function, even if they don't need the location.
+ * 5-box geocoding; key differentiator against consumer experience of Google Fusion Tables
+
+### Marketing Data Analysts
 
 
-## App Reverser
+
+## Reverse Geocoders
+### App Reverser
 Best personified by our Accelerator neighbors, Scarlet, these folks have lots of users and want to provide the weather to them when their users wake up every morning.
+* ex.
+ * Scarlet
+ * Dark Sky
+ * Foursquare
+ * Yelp
+* Subsets
+* Must Haves
+ * Great data; accurate and resonates with the person. Places should be human readable and “Yes I’m there”, minimal reformatting
+ * Target-able to “region” e.g. neighborhood or an address depending on the circumstance
+* Nice to Have
+ * Awareness of relevance of data; smart defaults allow intelligent, and non-confusing overrides of what to display (and where to display it)
 
-## AdTech Reverser
-Nobody ever has just one question for a reverse geocoder. These folks have datsets, full of lots of datapoints, and they want to know what it, or where it is.
+
+
+### AdTech Reverser
+Nobody ever has just one question for a reverse geocoder. These folks have datsets, full of lots of datapoints, and they want to know what it, or where it is. Ususally they want it fast, so they can decide in real time whether to serve a particular ad to a particular person.
+* ex.
+ * ad brokers
+ * Inventory managers
+ * Publisher optimization
+ * interactive exchanges  
+* Subsets
+* Must Haves
+ * Blazingly high performance (ideally colocated)
+ * Very high volume
+ * Good coverage (global)
+ * Possible to enrich with third party data at the api call
+ * Batch good for analysis, streaming necessary for RTB
+* Data:
+ * Should be regional + segmented by area (e.g. down to neighborhoods, zip codes, FIPS codes, things that can be correlated to other consumer information).
+ * More than about the point, they want to make decisions based on the (aligned) criteria of the responses
+
+
 
 
 # Next Steps
