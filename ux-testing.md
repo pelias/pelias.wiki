@@ -51,10 +51,11 @@ This is a first stab at possible user groups. If this sounds like crazytalk, edi
  * Advocacy groups
 * Subsets
 * Must Haves
- * Matching valid addresses; if its a
+ * Matching valid addresses; if its a valid address in the US, it needs to be the first result. And none others.
 * Nice to Have
  * Address normalization; folks often use address normalization in the geocoder as their address normalization function, even if they don't need the location.
  * 5-box geocoding; key differentiator against consumer experience of Google Fusion Tables
+ * Actionable political boundaries declared as search terms
 
 ### Marketing Data Analysts
 
