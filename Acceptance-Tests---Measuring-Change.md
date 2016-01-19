@@ -40,3 +40,5 @@ _A note on timing: if it's taking a while to get a PR tested, flag it to the tea
 If you're an open source contributor looking to contribute code, reach out to a member of the team (either via our [Gitter Chat](https://gitter.im/pelias) or via [email](mailto:search@mapzen.com)) and we'll help you get set up. If this clause is still here, there's a good chance we haven't created a separate helpfile for "Getting Started with Testing" because we're just getting this process off the ground. Please reach out, and it'll likely help us even more folks out.
 
 To answer the question posed by this section header: all of us.
+
+

@@ -21,3 +21,24 @@
 
 :eight: `PROD_BUILD` index can be promoted to `PROD` and latest code deployed.
 > Acceptance Tests: `env=PROD` `branch=production`
+
+
+## Updating Tests After a Build Fails
+
+### Normal build (kicks off weekly + manually):
+1. prodbuild creates a schema from staging branch, run all importers from staging branch, and when all the importers are done
+2. Prodbuild runs acceptance test from staging branch
+3. IF succeeds: cRreates a snapshot on S3 of all of Prodbuild's Elasticsearch index
+4. Manual merge of all staging branches to production
+5. Human runs Script to roll everything over, then the script finishes by deploying API
+
+### If a test fails (because of a bad test) during a weekly build:
+
+1. prodbuild creates a schema from staging branch, run all importers from staging branch, and when all the importers are done
+2. Prodbuild runs acceptance test from staging branch
+3. TEST FAILS - email goes out
+4. Human investigates, updates tests (PR)
+5. Test should be labeled - `buildfix`
+6. Test gets merged to branch `master`, then to branch `staging`
+7. From branch `staging`, rerun prodbuild, while disabling importing (there's a big config file that lets you do that)
+8. Returns Step 3 (above - s3 snapshot)
