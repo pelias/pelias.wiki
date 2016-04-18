@@ -32,6 +32,7 @@ git pull # grab the latest changes
 bundle install # just to make sure the dependencies are up to date
 bundle exec rake -T # list all the tasks you can run if you are interested (optional)
 bundle exec rake deploy:rotate_index prod # this will quickly start a task that runs on AWS. it takes an hour or so to complete
+```
 
 #### Step 5
 Update the Release Notes.
