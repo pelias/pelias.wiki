@@ -1,51 +1,34 @@
-## the easier way...
-
-#### step 1
+#### Step 1
 Make yourself a github token, like so
 
 ![screenshot](images/github_api_access_token.png)
 
-#### step 2
-Clone and install [repo-crawler](https://github.com/dianashk/repo-crawler)
+#### Step 2
+Install [repo-crawler](https://github.com/dianashk/repo-crawler)
 
 ```bash
-$ git clone git@github.com:dianashk/repo-crawler.git
-$ cd repo-crawler
+$ sudo npm install -g repo-crawler
 ```
 
-#### step 3
+#### Step 3
 Run repo-crawler merge utility
 
 ```bash
-$ node merge.js <github-api-access-token> pelias
+# to merge master into staging
+$ repo-crawler merge --auth [your-auth-token] --org pelias 
+# to merge staging into production
+$ repo-crawler merge --auth [your-auth-token] --org pelias --base production --head staging
 ```
 
-You should see output resembling the following, for every repo in the org that has a `production` branch.
+#### Step 4
+Run index rotation script.
 
-```
-[api] Good news: nothing to merge!
-[scripts] Created PR: https://github.com/pelias/scripts/pull/13 with 4 commits [30 add / 22 del / 3 files]
-[acceptance-tests] Existing PR found: https://github.com/pelias/acceptance-tests/pull/162
-```
+This script completely automates the process of safely putting a new build and corresponding API code on production with no downtime.
 
-Using the above output you can hit each link to examine the pull requests and merge or close them as needed.
-
-## the harder way
-
-Look at each of the following repos to see which need merging and create pull requests where appropriate.
-
-* [schema] https://github.com/pelias/schema/compare/production...master
-
-* [api] https://github.com/pelias/api/compare/production...master
-
-* [geonames] https://github.com/pelias/geonames/compare/production...master
-
-* [quattroshapes] https://github.com/pelias/quattroshapes/compare/production...master
-
-* [openstreetmap] https://github.com/pelias/openstreetmap/compare/production...master
-
-* [openaddresses] https://github.com/pelias/openaddresses/compare/production...master
-
-* [acceptance-tests] https://github.com/pelias/acceptance-tests/compare/production...master
-
-* [scripts] https://github.com/pelias/scripts/compare/production...master
+```bash
+cd ~/repos/mapzen/pelias-deploy #or wherever you've cloned https://github.com/mapzen/pelias-deploy
+git stash # ignore any of your local config changes for this please
+git pull # grab the latest changes
+bundle install # just to make sure the dependencies are up to date
+bundle exec rake -T # list all the tasks you can run if you are interested (optional)
+bundle exec rake deploy:rotate_index prod # this will quickly start a task that runs on AWS. it takes an hour or so to complete
