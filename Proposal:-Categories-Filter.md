@@ -39,3 +39,7 @@ Here are examples and possible acceptance tests to validate this feature:
 - use of `categories` list + `focus.point`
 `/v1/search?categories=health,food&focus.point.lon=-73.984537&focus.point.lat=40.740134`
 >`pharmacies AND restaurants near focus point`
+
+
+### General Questions
+- *Consider using `kind` instead of `categories` to match the vector-tiles and WOF terminology. To indicate that the parameter is a list, would we then use `kinds`?*
