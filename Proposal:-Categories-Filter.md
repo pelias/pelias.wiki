@@ -20,3 +20,6 @@ Categories need to be mapped from original data sources into a common taxonomy.
 Here are examples and possible acceptance tests to validate this feature:
 
 - `/v1/search?categories=food&text=Didi` -> `1)	DiDi Dumpling, Manhattan, New York, NY, USA`
+- `/v1/search?categories=health&focus.point.lon=-73.984537&focus.point.lat=40.740134`
+- `/v1/search?categories=food&text=Didi&focus.point.lon=-73.984537&focus.point.lat=40.740134`
+
