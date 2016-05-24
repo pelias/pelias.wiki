@@ -62,7 +62,23 @@ Use of `categories` list + `focus.point`
 
 > pharmacies AND restaurants near focus point
 
- 
+
+### Exceptions and Error Conditions
+
+##### blank value
+If `categories` parameter is left blank, a warning should be returned in the geojson. The query should proceed as if no `categories` parameter was specified. 
+
+##### invalid value
+If `categories` parameter contains a single invalid category value an error should be returned to indicate that the query could not be performed as requested.
+
+##### single blank value in a list of many valid values
+If `categories` parameter looks something like `categories=food,  ,health`, query should be performed with `categories` set to `food,health`. No warnings or errors should be reported.
+
+##### single invalid value in a list of many valid values 
+If `categories` parameter contains an invalid non-empty value in a list of other valid values, a warning should be returned in the geojson that the invalid category will be ignored. Query should be performed using only the valid categories.
+
+##### list of invalid values
+If `categories` parameter contains only invalid non-empty values, an error should be returned to indicate that the query could not be performed as requested.
 
 ## General Questions
 - *Consider using `kind` instead of `categories` to match the vector-tiles and WOF terminology. To indicate that the parameter is a list, would we then use `kinds`? That sounds funny.*
