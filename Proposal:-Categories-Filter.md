@@ -64,15 +64,17 @@ Use of `categories` list + `focus.point`
 
 
 ### Exceptions and Error Conditions
+It seems like a good idea to help users recognize they've made a mistake, and users are more likely to recognize a mistake if you send back an error instead of a warning. Warnings most often don't get many eyeballs on them.
+So in a lot of the cases below, errors will be returned and the queries will fail.
 
 ##### blank value
-If `categories` parameter is left blank, a warning should be returned in the geojson. The query should proceed as if no `categories` parameter was specified. 
+If `categories` parameter is left blank, an error should be returned to indicate that the query could not be performed as requested.
 
 ##### invalid value
 If `categories` parameter contains a single invalid category value an error should be returned to indicate that the query could not be performed as requested.
 
 ##### single blank value in a list of many valid values
-If `categories` parameter looks something like `categories=food,  ,health`, query should be performed with `categories` set to `food,health`. No warnings or errors should be reported.
+If `categories` parameter looks something like `categories=food,  ,health`, an error should be returned to indicate that the query could not be performed as requested.
 
 ##### single invalid value in a list of many valid values 
 If `categories` parameter contains an invalid non-empty value in a list of other valid values, a warning should be returned in the geojson that the invalid category will be ignored. Query should be performed using only the valid categories.
