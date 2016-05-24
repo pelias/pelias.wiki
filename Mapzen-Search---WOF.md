@@ -53,6 +53,7 @@ The top result for that query will look as follows:
 
 We should pay particular attention to the `source_id` property, which in the above example is set to `101750367`. That is the WOF id for London. Now we can use that id to locate the additional details pertaining to London.
 
+### Step 2: Fetch WOF geometries
 There are several ways to explore the WOF data set.
 
 1. Browse the record details visually using the Spelunker tool: https://whosonfirst.mapzen.com/spelunker/id/101750367
