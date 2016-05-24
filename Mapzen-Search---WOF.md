@@ -56,11 +56,13 @@ We should pay particular attention to the `source_id` property, which in the abo
 ### Step 2: Fetch WOF geometries
 There are several ways to explore the WOF data set.
 
-1. Browse the record details visually using the Spelunker tool: https://whosonfirst.mapzen.com/spelunker/id/101750367
+##### Visually browse
+Browse the record details visually using the Spelunker tool: https://whosonfirst.mapzen.com/spelunker/id/101750367
 
-> Note the source_id has been appended to the following url: `https://whosonfirst.mapzen.com/spelunker/id/`
+*Note the source_id has been appended to the following url: `https://whosonfirst.mapzen.com/spelunker/id/`*
 
-2. You can request the raw geojson data from here: https://whosonfirst.mapzen.com/data/101/750/367/101750367.geojson
+##### Fetch raw geojson
+You can request the raw geojson data from here: https://whosonfirst.mapzen.com/data/101/750/367/101750367.geojson
 
 For more details on how the ids are split up into the properly formatted url, see [here](https://whosonfirst.mapzen.com/data/).
 
