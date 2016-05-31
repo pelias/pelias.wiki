@@ -5,7 +5,7 @@ The /reverse endpoint as it works now is more search than geocoding.  That is, i
 Reverse geocoders normally have the following attributes:
 
 - return a single result
-- response measured in single milliseconds
+- single milliseconds performance
 - a house number + street is the ideal return value, but there are fallbacks:
   1.  point house number + street name within, say, `x` meters of the input point
   2.  interpolated house number + street name where input point is contained within a fat street line string of known blocks
