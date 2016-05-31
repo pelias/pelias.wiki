@@ -48,7 +48,7 @@ Currently the /reverse endpoint doesn’t discriminate between layers but with t
 
 The existing /reverse endpoint also supports a `coarse` parameter but also looks for the nearest centroid at the specified layer which can lead to misleading behavior.  For example, this request searches for the nearest country to a lat/lon in New Mexico:
 
-[https://search.mapzen.com/v1/reverse?api_key=search-xDYkNp8&point.lat=34.064250&point.lon=-106.903453&layers=country](Socorro, NM, USA)
+[Socorro, NM, USA](https://search.mapzen.com/v1/reverse?api_key=search-xDYkNp8&point.lat=34.064250&point.lon=-106.903453&layers=country)
 
 The radius is 500km (at the time of writing this) but the center of the US is not within this range.  
 
