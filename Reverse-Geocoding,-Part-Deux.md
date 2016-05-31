@@ -57,3 +57,115 @@ In this request, the input lat/lon is in Italy but just outside of Vatican City,
 [Just outside of Vatican City](https://search.mapzen.com/v1/reverse?api_key=search-xDYkNp8&point.lat=41.906228&point.lon=12.444851&layers=country&size=1)
 
 As a consumer of a reverse geocoder, I would expect a coarse reverse geocode to operate like a PiP service, not a within-a-radius behavior.
+
+```
+GET pelias/address/_search
+{
+  "query": {
+    "filtered": {
+      "query": {
+        "bool": {
+          "must": []
+        }
+      },
+      "filter": {
+        "bool": {
+          "must": [
+            {
+              "geo_distance": {
+                "distance": "61m",
+                "distance_type": "plane",
+                "optimize_bbox": "indexed",
+                "_cache": true,
+                "center_point": {
+                  "lat": 39.898746,
+                  "lon": -76.606958
+                }
+              }
+            },
+            {
+              "terms": {
+                "source": [
+                  "openaddresses",
+                  "openstreetmap"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "size": 1,
+  "track_scores": true,
+  "sort": [
+    "_score",
+    {
+      "_geo_distance": {
+        "order": "asc",
+        "distance_type": "plane",
+        "center_point": {
+          "lat": 39.898746,
+          "lon": -76.606958
+        }
+      }
+    }
+  ]
+}
+```
+
+```
+GET pelias/address/_search
+{
+  "query": {
+    "filtered": {
+      "query": {
+        "bool": {
+          "must": []
+        }
+      },
+      "filter": {
+        "bool": {
+          "must": [
+            {
+              "geo_distance": {
+                "distance": "61m",
+                "distance_type": "plane",
+                "optimize_bbox": "indexed",
+                "_cache": true,
+                "center_point": {
+                  "lat": 34.002955,
+                  "lon": -106.726000
+                }
+              }
+            },
+            {
+              "terms": {
+                "source": [
+                  "openaddresses",
+                  "openstreetmap"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "size": 1,
+  "track_scores": true,
+  "sort": [
+    "_score",
+    {
+      "_geo_distance": {
+        "order": "asc",
+        "distance_type": "plane",
+        "center_point": {
+          "lat": 34.002955,
+          "lon": -106.726000
+        }
+      }
+    }
+  ]
+}
+```
