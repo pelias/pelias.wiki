@@ -39,10 +39,13 @@ Use of `categories` alone
 > error due to missing text param. inform user to switch to /reverse for such queries
 
 
-### `/reverse`
+### `/nearby`
 
 ##### Functionality
-- Add new filter parameter called `categories`
+- Brand new endpoint to represent what `/reverse` used to be and allow for various filters
+- Different from `/search` and `/autocomplete` in that it does not require a `text` parameter
+- Only required parameter is `point`
+- Supports a filter parameter called `categories`
 - The filter should accept either a single value or a comma separated list of values
 - When multiple values are provided, the filter should be an **OR** and records with any one of the values should be returned
 
@@ -50,15 +53,15 @@ Use of `categories` alone
 
 Use of `categories` + `point`
 
-`/v1/reverse?categories=health&point.lon=-73.984537&point.lat=40.740134`
+`/v1/nearby?categories=health&point.lon=-73.984537&point.lat=40.740134`
 
 > pharmacies near focus point
 
 
 
-Use of `categories` list + `focus.point`
+Use of `categories` list + `point`
 
-`/v1/reverse?categories=health,food&point.lon=-73.984537&point.lat=40.740134`
+`/v1/nearby?categories=health,food&point.lon=-73.984537&point.lat=40.740134`
 
 > pharmacies AND restaurants near focus point
 
