@@ -7,16 +7,16 @@ Reverse geocoders normally have the following attributes:
 - return a single result
 - single milliseconds performance
 - a house number + street is the ideal return value, but there are fallbacks:
-1. point house number + street name within, say, `x` meters of the input point
-1. interpolated house number + street name where input point is contained within a fat street line string of known blocks
-1. street name where input point is contained within a fat street line string of a street outside of known blocks
-1. venue polygon
-1. neighborhood polygon
-1. city polygon
-1. county polygon
-1. region polygon (at least outside the US, I can’t think of a place that’s outside of a county but within a region)
-1. country polygon (if there are points outside of all regions, counties, cities, etc)
-1. water feature polygon (Gulf of Mexico, Pacific Ocean, etc) 
+2. point house number + street name within, say, `x` meters of the input point
+3. interpolated house number + street name where input point is contained within a fat street line string of known blocks
+4. street name where input point is contained within a fat street line string of a street outside of known blocks
+5. venue polygon
+6. neighborhood polygon
+7. city polygon
+8. county polygon
+9. region polygon (at least outside the US, I can’t think of a place that’s outside of a county but within a region)
+10. country polygon (if there are points outside of all regions, counties, cities, etc)
+11. water feature polygon (Gulf of Mexico, Pacific Ocean, etc) 
 
 Until we get interpolated data, we can't do numbers 2 or 3, so initially a greater radius benefits us.  That can probably be reduced once we support interpolation.  
 
