@@ -2,6 +2,8 @@
 
 The /reverse endpoint as it works now is more search than geocoding.  That is, it returns POIs near a lat/lng in addition to a street.  The reverse endpoint should be re-worked to act more like a traditional reverse geocoder with optional parameters or URL paths to expose extended functionality.  
 
+## Ideal Functionality
+
 Reverse geocoders normally have the following attributes:
 
 - return a single result
