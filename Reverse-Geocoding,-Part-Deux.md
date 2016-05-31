@@ -58,6 +58,10 @@ In this request, the input lat/lon is in Italy but just outside of Vatican City,
 
 As a consumer of a reverse geocoder, I would expect a coarse reverse geocode to operate like a PiP service, not a within-a-radius behavior.
 
+## Examples
+
+This ES query returns a single result in a densely packed town (within 61 meters / 200 feet):
+
 ```
 GET pelias/address/_search
 {
@@ -113,6 +117,8 @@ GET pelias/address/_search
   ]
 }
 ```
+
+This ES query attempts to lookup an address in the middle of a desert and returns 0 results:
 
 ```
 GET pelias/address/_search
