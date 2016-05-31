@@ -60,6 +60,8 @@ As a consumer of a reverse geocoder, I would expect a coarse reverse geocode to 
 
 ## Examples
 
+### Dense Town
+
 This ES query returns a single result in a densely packed town (within 61 meters / 200 feet):
 
 ```
@@ -117,6 +119,68 @@ GET pelias/address/_search
   ]
 }
 ```
+
+### Sparsely-developed Area
+
+This ES query returns a single result in a sparsely-developed housing development (within 61 meters / 200 feet):
+
+```
+GET pelias/address/_search
+{
+  "query": {
+    "filtered": {
+      "query": {
+        "bool": {
+          "must": []
+        }
+      },
+      "filter": {
+        "bool": {
+          "must": [
+            {
+              "geo_distance": {
+                "distance": "61m",
+                "distance_type": "plane",
+                "optimize_bbox": "indexed",
+                "_cache": true,
+                "center_point": {
+                  "lat": 39.934408,
+                  "lon": -76.734529
+                }
+              }
+            },
+            {
+              "terms": {
+                "source": [
+                  "openaddresses",
+                  "openstreetmap"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "size": 4,
+  "track_scores": true,
+  "sort": [
+    "_score",
+    {
+      "_geo_distance": {
+        "order": "asc",
+        "distance_type": "plane",
+        "center_point": {
+          "lat": 39.934408,
+          "lon": -76.734529
+        }
+      }
+    }
+  ]
+}
+```
+
+### Unpopulated Area
 
 This ES query attempts to lookup an address in the middle of a desert and returns 0 results:
 
