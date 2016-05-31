@@ -182,7 +182,7 @@ GET pelias/address/_search
 
 ### Unpopulated Area
 
-This ES query attempts to lookup an address in the middle of a desert and returns 0 results:
+This ES query attempts to lookup an address in the middle of a desert and returns 0 results, which would trigger a fallback to WoF PiP:
 
 ```
 GET pelias/address/_search
