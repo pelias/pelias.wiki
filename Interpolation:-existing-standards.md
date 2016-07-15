@@ -113,11 +113,11 @@ This tag seems to be a more global/general approach towards defining house numbe
 
 [The wiki](http://wiki.openstreetmap.org/wiki/Addresses#Using_interpolation) says that the tag value should be a numeric offset which indicates "the value to increment between house numbers" (so generally `2` in western countries which follow the 'zigzag' schema).
 
-There is are also special cases where the tag value is either the string `odd` or `even` (there is also `all` but it is not clear what this means).
+There are also special cases where the tag value is either the string `odd` or `even` (there is also `all` but it is not clear what this means).
 
 In this case `odd` is equivalent to having an offset `2` but also implies that the range starts at an odd number. The inverse is true for `even`.
 
-For a full list of tiger tags in use see: [taginfo](http://taginfo.openstreetmap.org/keys/addr:interpolation#values), the most common tag values are:
+For a full list of `addr:interpolation` tags in use see: [taginfo](http://taginfo.openstreetmap.org/keys/addr:interpolation#values), the most common tag values are:
 
 |total|tag|
 |---|---|
