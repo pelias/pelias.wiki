@@ -139,11 +139,11 @@ The majority of `addr:interpolation` tags are 'invisible ways' which represent t
 
 ![basemap interpolation](http://missinglink.embed.s3.amazonaws.com/osm-interpolation-tag.png)
 
-In the example above the mapper has entered the first node and last note of the sequence, they tagged each with the `addr:street` and `addr:housenumber` tags and then joined the two with [a way](https://www.openstreetmap.org/way/251485113) which contains single tag `addr:interpolation:odd`, the way is represented by a dashed line.
+In the example above the mapper has entered the first node and last note of the sequence, they tagged each with the `addr:street` and `addr:housenumber` tags and then joined the two with [a way](https://www.openstreetmap.org/way/251485113) which contains a single tag `addr:interpolation:odd`, the way is represented by a dashed line.
 
-This seems to be the most common use of the tag, in some cases the mapper is simply trying to cover a large amount of ground quickly, maybe they got tired of drawing the individual building outline for each house or maybe the area is under construction, the wiki contains [some additional tags for defining the confidence of the survey](http://wiki.openstreetmap.org/wiki/Addresses#Using_Address_Interpolation_for_partial_surveys).
+This seems to be the most common use of the tag, in some cases the mapper is simply trying to cover a large amount of ground quickly, maybe they got tired of drawing the individual building outline for each house or maybe the area is still under construction, the wiki contains some additional tags for defining the [confidence of the survey](http://wiki.openstreetmap.org/wiki/Addresses#Using_Address_Interpolation_for_partial_surveys).
 
-In some areas its less common; or has been replaced by individual building outlines, in other areas it's more common:
+In some areas the interpolation values have been replaced by individual building outlines, in other areas it's more common, such as:
 
 ![basemap interpolation](http://missinglink.embed.s3.amazonaws.com/osm-interpolation-coverage.png)
 
