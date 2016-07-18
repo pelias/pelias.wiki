@@ -37,7 +37,7 @@ At time of writing we have ~285 million address points available to search from 
 
 Openstreetmap is an excellent source of road network data, the coverage of street addresses is fairly complete in some countries such as Germany and the USA, however it is sparse in other countries.
 
-There is an opportunity to increase the address points coverage provided by Openstreetmap by ~20M (estimate), this is covered later in this document; however it's clear that we will not be able to source a significant amount of global addresses from OSM.
+There is an opportunity to increase the address points coverage provided by Openstreetmap by ~20M (estimate) using interpolation tags, this is covered later in this document; however it's clear that we will not be able to source a significant amount of global addresses from OSM.
 
 #### Openaddresses
 
