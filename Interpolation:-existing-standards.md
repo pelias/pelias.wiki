@@ -2,6 +2,8 @@
 
 ### TIGER
 
+![tiger](https://www.census.gov/main/www/img/smalltiger.gif)
+
 The US census bureau have produced an export of street centerline coverage in the United States, Puerto Rica and the Island Areas since 1989, new versions of the data are released periodically on [their website](https://www.census.gov/geo/maps-data/data/tiger-line.html).
 
 The TIGER/Line files contain a schema for describing address ranges:
@@ -47,6 +49,8 @@ note: for a full list of properties see page 79 of the [TIGER technical document
 ---
 
 ### Openstreetmap
+
+![osm](http://wiki.openstreetmap.org/w/images/thumb/7/7e/Logo_by_hind_128x128.png/120px-Logo_by_hind_128x128.png)
 
 A failed import of TIGER@2005 was attempted during 2005/2006, it was aborted and the data purged due to [data integrity problems](http://wiki.openstreetmap.org/wiki/Old_TIGER_Import_2005/2006).
 
@@ -107,13 +111,13 @@ et cetera
 
 ===
 
-#### addr:interpolation
+#### addr:interpolation:*
 
-This tag seems to be a more global/general approach towards defining house number ranges in OSM.
+This is a more global/general approach towards defining house number ranges in OSM.
 
-[The wiki](http://wiki.openstreetmap.org/wiki/Addresses#Using_interpolation) says that the tag value should be a numeric offset which indicates "the value to increment between house numbers" (so generally `2` in western countries which follow the 'zigzag' schema).
+[The wiki](http://wiki.openstreetmap.org/wiki/Addresses#Using_interpolation) states that the tag value should be a numeric offset which indicates "the value to increment between house numbers" (so generally `2` in western countries which follow the 'zigzag' schema).
 
-There are also special cases where the tag value is either the string `odd` or `even` (there is also `all` but it is not clear what this means).
+There are also special cases where the tag value is either the string `odd` or `even` (there is also `all` but it is not clear what this means; presumably both).
 
 In this case `odd` is equivalent to having an offset `2` but also implies that the range starts at an odd number. The inverse is true for `even`.
 
@@ -129,4 +133,18 @@ For a full list of `addr:interpolation` tags in use see: [taginfo](http://taginf
 |~150|addr:interpolation=1|
 |~100|addr:interpolation=2|
 
-**note:** there are ~103M `highway:*` tags in OSM, less than 1% are tagged with interpolation metadata.
+It's natural to assume that the `addr:interpolation` tag is commonly added to ways which also contain a `highway:*` tag, looking at [taginfo](http://taginfo.openstreetmap.org/keys/addr%3Ainterpolation#combinations) shows us that only `643` of the ~2M interpolation tags actually belong to road network segments.
+
+The majority of `addr:interpolation` tags are 'invisible ways' which represent the path along which the houses will sit, on the base map they look like this:
+
+![basemap interpolation](http://missinglink.embed.s3.amazonaws.com/osm-interpolation-tag.png)
+
+In the example above the mapper has entered the first node and last note of the sequence, they tagged each with the `addr:street` and `addr:housenumber` tags and then joined the two with [a way](https://www.openstreetmap.org/way/251485113) which contains single tag `addr:interpolation:odd`, the way is represented by a dashed line.
+
+This seems to be the most common use of the tag, in some cases the mapper is simply trying to cover a large amount of ground quickly, maybe they got tired of drawing the individual building outline for each house or maybe the area is under construction, the wiki contains [some additional tags for defining the confidence of the survey](http://wiki.openstreetmap.org/wiki/Addresses#Using_Address_Interpolation_for_partial_surveys).
+
+In some areas its less common; or has been replaced by individual building outlines, in other areas it's more common:
+
+![basemap interpolation](http://missinglink.embed.s3.amazonaws.com/osm-interpolation-coverage.png)
+
+I would be interested in doing more research in to the amount of house numbers available in OSM using `addr:street` and `addr:housenumber` vs. using `addr:interpolation:*`. It would take some time to compute but would make a great blog post.
