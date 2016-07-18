@@ -107,7 +107,7 @@ In the case where we cannot find the exact house number *but* we know the street
 
 Interpolation is based on numeric 'ranges' of house numbers, it's not as precise as exact locations but can greatly increase the address coverage in the search engine.
 
-![interpolation](./tiger-interpolation-basics.png)
+![interpolation](http://missinglink.embed.s3.amazonaws.com/tiger-interpolation-basics.png)
 
 Interpolation can be complex due to the shape of the geometry, the offset from the road network, 'holes' in building ranges etc. This will be covered in more detail later in the document.
 
@@ -116,28 +116,3 @@ When discussing interpolation it's important to remember that although the posit
 Care must be taken in order to ensure that the destination point provided does not lie in a hazard. A naive linear interpolation between a group of points might center the destination point inside a building or water hazard, 'snapping' data to a road network should mitigate these issues.
 
 This issue is discussed in more detail later in this document in a section called 'interpolation'.
-
-## Clustering
-
-When processing openstreetmap data in a stream, some care
-
-A multi linestring geometry in Openstreetmap can contain many segements of a road with the same name. These segments must be 'joined' in order to
-
-## classification
-
-### confidence
-
-## interpolation
-
-
-## integration
-
-
-## extra
-
-flats/ non numeric
-snapping to street -potentially offset to the side
-
-![basics](./basics.png)
-
-![road_offset](./road_offset.png)
