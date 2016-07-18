@@ -1,3 +1,4 @@
+
 # improved address discovery
 
 This document dicusses address-range geocoding with Pelias in order to facilitate better address matching.
@@ -28,7 +29,7 @@ This separation of responsibility is core to our values, we consider it much mor
 At time of writing we have ~285 million address points available to search from two different data sources:
 
 | source | total address points |
-|--|--|
+|---|---|
 | openstreetmap | ~45M |
 | openaddresses | ~240M |
 
@@ -115,3 +116,28 @@ When discussing interpolation it's important to remember that although the posit
 Care must be taken in order to ensure that the destination point provided does not lie in a hazard. A naive linear interpolation between a group of points might center the destination point inside a building or water hazard, 'snapping' data to a road network should mitigate these issues.
 
 This issue is discussed in more detail later in this document in a section called 'interpolation'.
+
+## Clustering
+
+When processing openstreetmap data in a stream, some care
+
+A multi linestring geometry in Openstreetmap can contain many segements of a road with the same name. These segments must be 'joined' in order to
+
+## classification
+
+### confidence
+
+## interpolation
+
+
+## integration
+
+
+## extra
+
+flats/ non numeric
+snapping to street -potentially offset to the side
+
+![basics](./basics.png)
+
+![road_offset](./road_offset.png)
