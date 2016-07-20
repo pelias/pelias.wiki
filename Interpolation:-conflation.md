@@ -10,15 +10,15 @@ Conflation for search is a similar process as for routing and display, the only 
 
 Returning a list of osm ways is not acceptable for search as it will result in an experience such as:
 
-![conflation-problem](./search-conflation-problem.png)
+![conflation-problem](http://missinglink.embed.s3.amazonaws.com/search-conflation-problem.png)
 
 A better user experience would be to provide 'address ranges' of the street:
 
-![conflation-problem2](./search-conflation-problem2.png)
+![conflation-problem2](http://missinglink.embed.s3.amazonaws.com/search-conflation-problem2.png)
 
 An ideal experience would be to provide the exact street address:
 
-![conflation-problem3](./search-conflation-problem3.png)
+![conflation-problem3](http://missinglink.embed.s3.amazonaws.com/search-conflation-problem3.png)
 
 ### Grouping Openstreetmap entities
 
@@ -30,7 +30,7 @@ The most basic streets in Openstreetmap are an ordered collection of 'nodes' gro
 
 | network | tags |
 |:-:|:-:|
-| ![osm-street-simple](./osm-street-simple.png) | ![osm-street-simple-tags](./osm-street-simple-tags.png) |
+| ![osm-street-simple](http://missinglink.embed.s3.amazonaws.com/osm-street-simple.png) | ![osm-street-simple-tags](http://missinglink.embed.s3.amazonaws.com/osm-street-simple-tags.png) |
 
 These entities are relatively simple to import as they do not contain multiple line segments, some care will need to be taken when computing the centroid value; which should lie on the line string rather than in the center of the bounding-box.
 
@@ -40,9 +40,9 @@ More complex roads require the road be split up in to 2 or more 'ways', such as 
 
 | network | tags |
 |:-:|:-:|
-|![osm-street-multiple-1](./osm-street-multiple-1.png) | ![osm-street-multiple-1-tags](./osm-street-multiple-1-tags.png) |
-|![osm-street-multiple-2](./osm-street-multiple-2.png) | ![osm-street-multiple-2-tags](./osm-street-multiple-2-tags.png) |
-|![osm-street-multiple-3](./osm-street-multiple-3.png) | ![osm-street-multiple-3-tags](./osm-street-multiple-3-tags.png) |
+|![osm-street-multiple-1](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-1.png) | ![osm-street-multiple-1-tags](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-1-tags.png) |
+|![osm-street-multiple-2](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-2.png) | ![osm-street-multiple-2-tags](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-2-tags.png) |
+|![osm-street-multiple-3](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-3.png) | ![osm-street-multiple-3-tags](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-3-tags.png) |
 
 These entities are usually related by common 'nodes', usually at the extremes of the line string.
 
@@ -64,7 +64,7 @@ The most complex case is when two parts of are road a broken up by large spatial
 
 A good example is Golden Gate Park in San Francisco, here you can see that all the north/south avenues are completely disjoined by the park:
 
-![golden-gate](./golden-gate-park.png)
+![golden-gate](http://missinglink.embed.s3.amazonaws.com/golden-gate-park.png)
 
 New York city has adopted an convention for these disjoined streets, usually prefixing their names with either 'East' or 'West' in order to disambiguate the two sides of the park.
 
@@ -81,6 +81,6 @@ There is much more complexity to this problem that covered here, again great car
 
 The world is a weird and wonderful place, it's best not to assume anything about how road networks are constructed, there will always be unusual geometries to be found, such as this:
 
-![earls-court-sq](./earls-court-square.png)
+![earls-court-sq](http://missinglink.embed.s3.amazonaws.com/earls-court-square.png)
 
 It's best not to dwell on these unusual geometries as they are the exception rather than the rule.
