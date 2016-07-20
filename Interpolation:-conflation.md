@@ -2,6 +2,8 @@
 
 Pelias imports address data from many different sources; some contain line geometry while others contains address points or interpolation ranges.
 
+None of our source data sets currently contains street or address concordances, grouping data is necessarily in order to establish the data refers to the same entity/entities.
+
 It's important to be able to combine these data in order to:
 
 - increase our street address coverage
@@ -9,7 +11,7 @@ It's important to be able to combine these data in order to:
 - associate point data to road network data
 - deduplicate results
 
-None of our source data sets currently contains street or address concordances, grouping data is necessarily in order to establish the data refers to the same entity/entities.
+This document outlines the different types of data we import and suggests some grouping techniques we can use to associate them.
 
 ### Conflation for search
 
