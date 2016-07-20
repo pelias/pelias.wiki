@@ -1,7 +1,13 @@
-
 ## Conflation
 
-We will need to combine different datasets, some contain line geometry while others contains address points or interpolation ranges. Combining data sets increases coverage while reducing 'holes' in the data which can cause a loss of interpolation precision.
+Pelias imports address data from many different sources; some contain line geometry while others contains address points or interpolation ranges.
+
+It's important to be able to combine these data in order to:
+
+- increase our street address coverage
+- reduce 'holes' in the data which can cause a loss of precision
+- associate point data to road network data
+- deduplicate results
 
 None of our source data sets currently contains street or address concordances, grouping data is necessarily in order to establish the data refers to the same entity/entities.
 
