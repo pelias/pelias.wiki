@@ -104,7 +104,7 @@ For this reason, the OSM entity tagged with `addr:housenumber` rarely shares a c
 
 In order to group these street numbers with the road network to which they belong, we must use the same technique as discussed above:
 
-Using a combination of spatial distance and linguistic similarity we can; with a degree of confidence; establish to which road segment the street number belong.
+Using a combination of spatial distance and linguistic similarity we can; with a degree of confidence; establish to which road segment the street number belongs to.
 
 #### Openstreetmap ways
 
