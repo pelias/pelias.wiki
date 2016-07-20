@@ -116,7 +116,7 @@ Similar to the above; except in this case the `addr:housenumber` tag has been ap
 
 #### Openstreetmap interpolation lines
 
-Openstreetmap contains invisible 'interpolation lines' representing the path along which a range of addresses and guide path to where the house numbers will lie:
+Openstreetmap contains invisible 'interpolation lines'; these ways group a range of addresses with a guide path which shows where the missing house numbers should lie:
 
 | geometry | tags |
 |:-:|:-:|
