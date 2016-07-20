@@ -51,6 +51,7 @@ In some cases the line string may be 'broken', it may not share common nodes due
 A spatial search can be performed to attempt to find other nodes in close spatial proximity which belong to a way which share the same name.
 
 Some caveats to avoid are:
+
 1. some cities have two or more roads with the same name, joining them would be incorrect.
 2. there is potential for different spelling between ways, a street name normalization function should be used to detemine if the names 'match' or not.
 
