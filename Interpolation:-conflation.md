@@ -53,7 +53,7 @@ More complex roads require the road be split up in to 2 or more 'ways', such as 
 |![osm-street-multiple-2](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-2.png) | ![osm-street-multiple-2-tags](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-2-tags.png) |
 |![osm-street-multiple-3](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-3.png) | ![osm-street-multiple-3-tags](http://missinglink.embed.s3.amazonaws.com/osm-street-multiple-3-tags.png) |
 
-These entities are usually related by common 'nodes', usually at the extremes of the line string.
+These entities are usually related by common 'nodes', usually at the extremes of the constituent line segments.
 
 In some cases the line string may be 'broken', it may not share common nodes due to an obstacle such as an intersection or another feature.
 
