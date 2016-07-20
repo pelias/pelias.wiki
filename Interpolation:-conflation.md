@@ -102,7 +102,7 @@ For this reason, the OSM entity tagged with `addr:housenumber` rarely shares a c
 |![earls-court-51-node](http://missinglink.embed.s3.amazonaws.com/earls-court-51-node.png) | ![earls-court-51-node](http://missinglink.embed.s3.amazonaws.com/earls-court-51-node-tags.png) |
 |![earls-court-51-way](http://missinglink.embed.s3.amazonaws.com/earls-court-51-way.png) | ![earls-court-51-way](http://missinglink.embed.s3.amazonaws.com/earls-court-51-way-tags.png) |
 
-In order to group these street numbers with the road network to which they belong, we must use the same technique discussed above:
+In order to group these street numbers with the road network to which they belong, we must use the same technique as discussed above:
 
 Using a combination of spatial distance and linguistic similarity we can; with a degree of confidence; establish to which road segment the street number belong.
 
