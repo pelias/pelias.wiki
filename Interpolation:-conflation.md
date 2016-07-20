@@ -85,7 +85,9 @@ It's also common for road networks to be disjoined multiple times, such as in [t
 There is much more complexity to this problem than covered here, again great care must be taken when computing a centroid value for these networks as:
 
 1. a bounding box centroid would result in the centroid being inside the obstacle rather than on the road network.
-2. the road network can be very large, spanning multiple cities/states.
+2. the road network can be very large, spanning multiple cities/states or countries!
+
+![oresund-bridge](http://missinglink.embed.s3.amazonaws.com/oresund-bridge.png)
 
 #### Irregular geometries
 
