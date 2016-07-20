@@ -73,7 +73,7 @@ Parks are only the 'tip of the iceberg' regarding disjoined road networks, there
 
 It's also common for road networks to be disjoined multiple times, such as in [this example](https://gist.github.com/missinglink/564835c5465bf83dac9056d77da9c529).
 
-There is much more complexity to this problem that covered here, again great care must be taken when computing a centroid value for these networks as:
+There is much more complexity to this problem than covered here, again great care must be taken when computing a centroid value for these networks as:
 
 1. a bounding box centroid would result in the centroid being inside the obstacle rather than on the road network.
 2. the road network can be very large, spanning multiple cities/states.
