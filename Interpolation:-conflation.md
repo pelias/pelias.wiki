@@ -57,7 +57,7 @@ Some caveats to avoid are:
 
 Again, some care must be taken when computing a centroid value for the network. There is potential for the joined road network to be very long, it may span several different neighborhoods (or even states!).
 
-In cases where a single centroid value doesn't make sense, it might be best to split these entities in to 2 different road networks in order to avoid facilitate more intuitive search for the user.
+There will be cases where a single centroid value doesn't make sense. It might be best to split these entities in to 2 different road networks in order to provide a more intuitive search to the user.
 
 #### Disjoined lines
 
