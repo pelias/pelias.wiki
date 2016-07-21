@@ -1,5 +1,5 @@
 
-# improved address discovery
+# Improved address discovery
 
 This document dicusses address-range geocoding with Pelias in order to facilitate better address matching.
 
