@@ -1,4 +1,3 @@
-
 ## Interpolation
 
 This document outlines a proposal for refactoring how street addresses are stored and retrieved in Pelias.
@@ -41,6 +40,8 @@ Three strategies for conflating the OSM road network were considered:
 
 #### Exporting the Valhalla routing graph
 
+![generic graph image](http://i.stack.imgur.com/JrBdQ.png)
+
 Valhalla doesn't store OSM ways, it breaks up the source data in to a graph of 'edges'. Each edge is marked up with [meta data such as this](https://gist.github.com/missinglink/b2ac67f51d132b591868a9ef60061c43).
 
 By [iterating over all the tiles](https://github.com/valhalla/tools/issues/60) we can walk the graph and join adjacent road segments with the same name.
@@ -61,6 +62,8 @@ Future work can be planned in v2 to:
 - Break line strings on geographic / political boundaries.
 
 ### Point data
+
+![generic house number image](http://wiki.openstreetmap.org/w/images/f/f2/Housenumber_example_kms_2.png)
 
 Point data from Openstreetmap and OpenAddresses will need to be associated to the correct segment of the road network (a single entry from the dump above).
 
