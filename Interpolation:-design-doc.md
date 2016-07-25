@@ -3,6 +3,8 @@
 
 This document outlines a proposal for refactoring how street addresses are stored and retrieved in Pelias.
 
+> An introduction to addresses in Pelias can be found in: https://github.com/pelias/pelias/wiki/Interpolation:-introduction
+
 The strategic goals of the work are:
 
 - Ensuring every street in Openstreetmap is indexed and retrievable.
