@@ -9,7 +9,7 @@ The strategic goals of the work are:
 
 - Ensuring every street in Openstreetmap is indexed and retrievable.
 - Supporting address ranges as provided by Openstreetmap, TIGER, et al.
-- Combining and de-duplicating arbitrary address point data sets.
+- Combining and de-duplicating distinct address point data sets.
 - Designing the system to scale beyond 1B address points.
 - Allow room for future extension / improvements.
 
