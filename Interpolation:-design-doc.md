@@ -47,9 +47,10 @@ The process would take around 2 hours and would produce a dump file containing:
 
 - a single continuous line string representing the geometry of the road
 - the street name
+- (optionally) meta data about the street such as direction
 - (optionally) a centroid value for the street
 
-Note: the algorithm will favour the longest contiguous path, in the case of disjoined streets and geometries that cannot be represented using a single line; a second line will be produced with the same street name.
+**note:** the algorithm will favour the longest contiguous path, in the case of disjoined streets and geometries that cannot be represented using a single line; a second line will be produced with the same street name.
 
 Future work can be planned in v2 to:
 
@@ -63,7 +64,7 @@ Point data from Openstreetmap and OpenAddresses will need to be associated to th
 
 Given only a lat/lon pair and a street name, the system must be able to quickly find the appropriate road network segment and retrieve a unique ID representing it.
 
-As above, the quality of the street normalization and spelling check detection will affect the quality of the matching algorithm.
+As above, the quality of the street normalization and spelling error detection will affect the quality of the matching algorithm.
 
 The house number point should then be projected on the line string, this will give us a new point which is guaranteed to lie on the line string.
 
@@ -77,7 +78,7 @@ Range data from Openstreetmap and TIGER will also need to be associated to the c
 
 There is a performance vs. index size tradeoff that can be made here, either the range data can be 'expanded' at index time or at query time. It seems that query time expansion of ranges would be preferable as it keeps the index smaller and allows behavioural modifications without a full reindex.
 
-Judging by the tag statistic in the link above we will get much more value from supporting `addr:interpolation:*` tags than TIGER `from_address_right` etc tags. I would recommend not supporting TIGER tags in the v1 work.
+Judging by the tag statistics in the link above we will get much more value from supporting `addr:interpolation:*` tags than TIGER `from_address_right` etc tags. I would recommend not supporting TIGER tags in the v1 work.
 
 The OSM interpolation tags simply join two of the points mentioned above, so importing these ranges is very easy, simply associate them to the same road network as the child points, no further project need be performed at this time.
 
