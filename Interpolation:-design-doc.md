@@ -1,3 +1,4 @@
+
 ## Interpolation
 
 This document outlines a proposal for refactoring how street addresses are stored and retrieved in Pelias.
@@ -76,6 +77,8 @@ The house number point should then be [projected on the line string](http://stac
 The projected point data is saved along with the original position, one will be used for exact matches while the other will provide interpolation data.
 
 ### Range data
+
+![range](http://missinglink.embed.s3.amazonaws.com/osm-interpolation-tag.png)
 
 Range data from Openstreetmap and TIGER will also need to be associated to the correct segment of the road network.
 
