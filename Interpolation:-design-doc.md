@@ -68,7 +68,7 @@ Given only a lat/lon pair and a street name, the system must be able to quickly 
 
 As above, the quality of the street normalization and spelling error detection will affect the quality of the matching algorithm.
 
-The house number point should then be projected on the line string, this will give us a new point which is guaranteed to lie on the line string.
+The house number point should then be [projected on the line string](http://stackoverflow.com/questions/10301001/perpendicular-on-a-line-segment-from-a-given-point), this will give us a new point which is guaranteed to lie on the line string.
 
 The projected point data is saved along with the original position, one will be used for exact matches while the other will provide interpolation data.
 
