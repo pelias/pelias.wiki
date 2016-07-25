@@ -8,7 +8,7 @@ This document outlines a proposal for refactoring how street addresses are store
 The strategic goals of the work are:
 
 - Ensuring every street in Openstreetmap is indexed and retrievable.
-- Supporting address ranges from TIGER & Openstreetmap.
+- Supporting address ranges as provided by Openstreetmap, TIGER, et al.
 - Combining and de-duplicating arbitrary address point data sets.
 - Designing the system to scale beyond 1B address points.
 - Allow room for future extension / improvements.
