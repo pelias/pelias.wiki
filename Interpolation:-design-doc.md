@@ -59,7 +59,7 @@ The process would take around 2 hours and would produce a dump file containing:
 Future work can be planned in v2 to:
 
 - Improve the name matching algorithm.
-- Reduce the amount of duplicate line segments produced.
+- Reduce the number of duplicate line segments produced.
 - Break line strings on geographic / political boundaries.
 
 ### Point data
@@ -80,15 +80,15 @@ The projected point data is saved along with the original position, one will be 
 
 ![range](http://missinglink.embed.s3.amazonaws.com/osm-interpolation-tag.png)
 
-Range data from Openstreetmap and TIGER will also need to be associated to the correct segment of the road network.
+Range data from Openstreetmap and TIGER will also need to be associated with the correct segment of the road network.
 
 > Information about available ranges is outlined in more detail in: https://github.com/pelias/pelias/wiki/Interpolation:-existing-standards
 
-There is a performance vs. index size tradeoff that can be made here, either the range data can be 'expanded' at index time or at query time. It seems that query time expansion of ranges would be preferable as it keeps the index smaller and allows behavioural modifications without a full reindex.
+There is a performance vs. index size tradeoff that can be made here, either the range data can be 'expanded' at index time or at query time. It seems that query time expansion of ranges would be preferable as it keeps the index smaller and allows behavioral modifications without a full reindex.
 
 Judging by the tag statistics in the link above we will get much more value from supporting `addr:interpolation:*` tags than TIGER `from_address_right` etc tags. I would recommend not supporting TIGER tags in the v1 work.
 
-The OSM interpolation tags simply join two of the points mentioned above, so importing these ranges is very easy, simply associate them to the same road network as the child points, no further project need be performed at this time.
+The OSM interpolation tags simply join two of the points mentioned above, so importing these ranges is very easy, simply associate them to the same road network as the child points, no further projection need be performed at this time.
 
 ### Importing in to Pelias
 
@@ -103,7 +103,7 @@ The line strings should not be stored in Elasticsearch, they have the potential 
 ### Query logic
 
 ```
-Can we determine candidate street(s) based on the input test?
+Can we determine candidate street(s) based on the input text?
 [no] Fail
 
 Did the user provide a house number in the query?
