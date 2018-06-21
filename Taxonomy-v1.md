@@ -171,7 +171,7 @@ The taxonomy should be considered a public API and so therefore deprecation shou
 
 ### Top Level
 
-- `accomodation` - hotels / other non-residential places to sleep
+- `accommodation` - hotels / other non-residential places to sleep
 - `admin` - political/state/regional administrative boundaries.
 - `entertainment` - personal enjoyment, fun, all ages
 - `education` - primary focus is education/training/study
