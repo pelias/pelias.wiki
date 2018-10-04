@@ -16,7 +16,7 @@ In order to define some objective truths of quality we will first have to make c
 
 ## Use Cases
 
-### Global Gazetteer
+### Global Search
 
 ![gazeteer](http://peter.johnson.s3.amazonaws.com/gazeteer.png)
 
