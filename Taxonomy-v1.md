@@ -44,7 +44,7 @@ This proposal is based off 5 established place classification taxonomies, each w
 
 ### Foursquare
 
-https://developer.foursquare.com/categorytree
+https://developer.foursquare.com/docs/categories
 
 The foursquare taxonomy is extensive, it contains things like 'Country Dance Club', 'Palaces', 'Street Art', through to descriptions of one-off events like 'Music Festival'.
 
